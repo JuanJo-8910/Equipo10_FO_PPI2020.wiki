@@ -1,9 +1,9 @@
-# **Smart Energy** 
+# Smart Energy
 
-## **Resumen**
+## Resumen
 asdfasdfDS
 
-## ** Autores**
+##  Autores
 ### * Juan Jose Giraldo Molina
 ### * Felipe Collante Rivera
 ### * Santiago Osorio Zuleta
