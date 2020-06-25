@@ -38,3 +38,10 @@ Bienvenido a nuestra wiki
 
 ## 4.3 Entidades:
 * ### El pensamiento que hemos llevado hasta ahora es que nuestro sistema llegue más que todo a empresas grandes, ya que en estas se puede ver un consumo impresionante de energía a diferencia de otros lugares.
+
+***
+
+# 5. Visión:
+<p align="center" font-size="70"> 
+<img src="https://www.freepik.es/vector-premium/hombre-negocios-usando-telescopio-avion-papel_5579042.htm#page=1&query=vision&position=1"
+</p>
