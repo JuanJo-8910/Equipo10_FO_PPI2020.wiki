@@ -42,6 +42,7 @@ Bienvenido a nuestra wiki
 ***
 
 # 5. Visión:
+
 <p align="center" font-size="70"> 
-<img src="https://www.freepik.es/vector-premium/hombre-negocios-usando-telescopio-avion-papel_5579042.htm#page=1&query=vision&position=1"
+<img src="https://www.freepik.es/vector-premium/hombre-negocios-usando-telescopio-avion-papel_5579042.htm#page=1&query=vision&position=1">
 </p>
