@@ -10,8 +10,9 @@ Bienvenido a nuestra wiki
 
 # 1. Titulo del Proyecto:
 
-
-## Smart Energy
+<p align="center" font-size="70"> 
+<img src="https://user-images.githubusercontent.com/65958523/85743250-8092af80-b6c9-11ea-80d4-f384caaa9ec5.png" width="400">
+</p>
 
 # 2. Espina de Pescado:
 <p align="center" font-size="70"> 
