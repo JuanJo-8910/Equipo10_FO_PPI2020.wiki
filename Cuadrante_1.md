@@ -8,8 +8,7 @@ Bienvenido a nuestra wiki
 
 ***
 
-<cajsajdjajdjadjajdjjdajdjajdajdjdajdja
-# 1.Titulo del Proyecto:
+# 1. Titulo del Proyecto:
 
 
 ## Smart Energy
@@ -23,5 +22,19 @@ Bienvenido a nuestra wiki
 
 
 
-2. Declaracion Situacion Problema:
+# 3. Declaración Situación Problema:
 ## Nosotros evidenciamos que las empresas tienen un gran consumo de la energía fósil y es utilizada de una manera poco consciente y no tan efectiva, estas malas causas afectan al medio ambiente. Esta es provocada por la explotación de los combustibles fósiles.Tiene el efecto de causar enfermedades respiratorias, también es la causante de la lluvia ácida y la debilitación de la capa de ozono.
+
+***
+# 4. Identificación de los Interesados:
+
+## 4.1 Personas que usarán el sistema:
+* ### Directivas de las empresas
+* ### Administradores del sistema
+
+## 4.2 Personas interesadas en el sistema:
+* ### Personas del común que requieran el servicio
+* ### Competencias
+
+## 4.3 Entidades:
+* ### El pensamiento que hemos llevado hasta ahora es que nuestro sistema llegue más que todo a empresas grandes, ya que en estas se puede ver un consumo impresionante de energía a diferencia de otros lugares.
