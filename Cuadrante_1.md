@@ -31,7 +31,7 @@ Bienvenido a nuestra wiki
 ## Nosotros evidenciamos que las empresas tienen un gran consumo de la energía fósil y es utilizada de una manera poco consciente y no tan efectiva, estas malas causas afectan al medio ambiente. Esta es provocada por la explotación de los combustibles fósiles.Tiene el efecto de causar enfermedades respiratorias, también es la causante de la lluvia ácida y la debilitación de la capa de ozono.
 
 <p align="center" font-size="70"> 
-<img src="https://user-images.githubusercontent.com/65958246/85746062-cbadc200-b6cb-11ea-8fab-2f0d7ef0ed55.jpg" width="400">
+<img src="https://user-images.githubusercontent.com/65958246/85746572-2c3cff00-b6cc-11ea-8194-8cca0536e92e.jpg" width="400">
 </p>
 
 ***
