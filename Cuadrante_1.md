@@ -61,4 +61,4 @@ Bienvenido a nuestra wiki
 <img src="https://image.freepik.com/vector-gratis/hombre-negocios-usando-telescopio-avion-papel_24381-1046.jpg" width="400">
 </p>
 
-### Es un servicio para las empresas que tienen que gastar demasiada energía fósil al momento de hacer un proceso; se llama Smart Energy y es un panel solar que permitirá reducir el consumo de energía fósil, a diferencia de otras entidades que impulsan los paneles solares nuestro producto contará con una aplicación que llevará el registro de todas las acciones del panel solar.
+### Es un servicio para las empresas que tienen que gastar demasiada energía fósil al momento de hacer un proceso, se llama Smart Energy y es un panel solar que permitirá reducir el consumo de energía fósil; a diferencia de otras entidades que impulsan los paneles solares nuestro producto contará con una aplicación que llevará el registro de todas las acciones del panel solar.
