@@ -1,2 +1,2 @@
 # Smart Energy
-![nacional](https://user-images.githubusercontent.com/65958246/85726492-bfba0400-b6bb-11ea-9d37-e47ff2bcf5c1.jpg)
+![Espina de Pescado](https://user-images.githubusercontent.com/65958246/85727195-6f8f7180-b6bc-11ea-80fc-07fb6b3e2436.png)
