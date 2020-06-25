@@ -14,6 +14,10 @@ Bienvenido a nuestra wiki
 <img src="https://user-images.githubusercontent.com/65958523/85743250-8092af80-b6c9-11ea-80d4-f384caaa9ec5.png" width="600">
 </p>
 
+
+***
+
+
 # 2. Espina de Pescado:
 <p align="center" font-size="70"> 
 <img src="https://user-images.githubusercontent.com/65958246/85727195-6f8f7180-b6bc-11ea-80fc-07fb6b3e2436.png"
