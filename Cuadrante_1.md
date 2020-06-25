@@ -42,7 +42,7 @@ Bienvenido a nuestra wiki
 ## 4.4 Matriz de Interesados:
 
 <p align="center" font-size="70"> 
-<img src="https://user-images.githubusercontent.com/65958246/85741847-60aebc00-b6c8-11ea-836e-80814916105d.png" width="400">
+<img src="https://user-images.githubusercontent.com/65958246/85741847-60aebc00-b6c8-11ea-836e-80814916105d.png" width="600">
 </p>
 
 ***
