@@ -28,7 +28,7 @@ Bienvenido a nuestra wiki
 
 
 # 3. Declaración Situación Problema:
-## Nosotros evidenciamos que las empresas tienen un gran consumo de la energía fósil y es utilizada de una manera poco consciente y no tan efectiva, estas malas causas afectan al medio ambiente. Esta es provocada por la explotación de los combustibles fósiles.Tiene el efecto de causar enfermedades respiratorias, también es la causante de la lluvia ácida y la debilitación de la capa de ozono.
+## Nosotros evidenciamos que las empresas tienen un gran consumo de energía fósil y es utilizada de una manera poco consciente y no tan efectiva, estas malas practicas afectan al medio ambiente y promueve la explotación de los combustibles fósiles.Tiene el efecto de causar enfermedades respiratorias, también es la causante de la lluvia ácida y la debilitación de la capa de ozono.
 
 <p align="center" font-size="70"> 
 <img src="https://user-images.githubusercontent.com/65958246/85746572-2c3cff00-b6cc-11ea-8194-8cca0536e92e.jpg" width="400">
