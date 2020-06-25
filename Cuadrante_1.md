@@ -3,7 +3,7 @@ Bienvenido a nuestra wiki
 </h1>
 
 <p align="center" font-size="70"> 
-<img src="https://image.freepik.com/vector-gratis/composicion-bienvenida-personaje-diseno-plano_23-2147895814.jpg" width="600">
+<img src="https://image.freepik.com/vector-gratis/composicion-bienvenida-personaje-diseno-plano_23-2147895814.jpg" width="400">
 </p>
 
 ***
@@ -11,7 +11,7 @@ Bienvenido a nuestra wiki
 # 1. Titulo del Proyecto:
 
 <p align="center" font-size="70"> 
-<img src="https://user-images.githubusercontent.com/65958523/85743250-8092af80-b6c9-11ea-80d4-f384caaa9ec5.png" width="400">
+<img src="https://user-images.githubusercontent.com/65958523/85743250-8092af80-b6c9-11ea-80d4-f384caaa9ec5.png" width="600">
 </p>
 
 # 2. Espina de Pescado:
