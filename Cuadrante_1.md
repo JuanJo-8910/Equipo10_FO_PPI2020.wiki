@@ -43,7 +43,7 @@ Bienvenido a nuestra wiki
 
 ## 4.2 Personas interesadas en el sistema:
 * ### Personas del común que requieran el servicio
-* ### Competencias
+* ### Competencia
 
 ## 4.3 Entidades:
 * ### El pensamiento que hemos llevado hasta ahora es que nuestro sistema llegue más que todo a empresas grandes, ya que en estas se puede ver un consumo impresionante de energía a diferencia de otros lugares.
