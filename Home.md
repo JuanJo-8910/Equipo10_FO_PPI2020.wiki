@@ -1,5 +1,5 @@
 # Hola! Bienvenido a nuestra Wiki
-![](https://www.freepik.es/vector-gratis/composicion-bienvenida-personaje-diseno-plano_2798154.htm#page=1&query=bienvenida&position=5)
+
 ## 1.Titulo del Proyecto:
 ## Smart Energy
 
