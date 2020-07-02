@@ -29,4 +29,7 @@ Visión: Es un servicio para las empresas que tienen que gastar demasiada energ�
     <td></td>
     <td>Impulsar las energías renovables.</td>
   </tr>
+  <tr>
+    <td>Competencia: Empresas que también impulsan la energía amigable con el medio ambiente con paneles solares.</td>
+  </tr>
 </table>
