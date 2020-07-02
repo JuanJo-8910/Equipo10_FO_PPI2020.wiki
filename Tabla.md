@@ -18,7 +18,7 @@ Visión: Es un servicio para las empresas que tienen que gastar demasiada energ�
 
   </tr>
   <tr>
-    <td>Administradores del sistema: Personas encargadas del mantenimiento y el correcto funcionamiento de la aplicación.</td>
+    <td> <b>Administradores del sistema: </B> Personas encargadas del mantenimiento y el correcto funcionamiento de la aplicación.</td>
     <td>Reducir la contaminación ambiental ocasionada por los combustibles fósiles.</td>
     <td>Generar energía amigable con el medio ambiente.</td>
     <td>Disminuir la explotación de combustibles fósiles.</td>
