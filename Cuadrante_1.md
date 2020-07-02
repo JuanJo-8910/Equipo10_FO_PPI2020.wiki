@@ -28,7 +28,7 @@ Bienvenido a nuestra wiki
 
 
 # Declaración Situación Problema:
-## Nosotros evidenciamos que las empresas tienen un gran consumo de energía fósil y es utilizada de una manera poco consciente y no tan efectiva, estas malas practicas afectan al medio ambiente y promueve la explotación de los combustibles fósiles.Tiene el efecto de causar enfermedades respiratorias, también es la causante de la lluvia ácida y la debilitación de la capa de ozono.
+## Nosotros evidenciamos que las empresas tienen un gran consumo de energía fósil y es utilizada de una manera poco consciente y no tan efectiva, estas malas causas afectan al medio ambiente y promueve la explotación de los combustibles fósiles.Tiene el efecto de causar enfermedades respiratorias, también es la causante de la lluvia ácida y la debilitación de la capa de ozono.
 
 <p align="center" font-size="70"> 
 <img src="https://user-images.githubusercontent.com/65958246/85746572-2c3cff00-b6cc-11ea-8194-8cca0536e92e.jpg" width="400">
@@ -61,4 +61,4 @@ Bienvenido a nuestra wiki
 <img src="https://image.freepik.com/vector-gratis/hombre-negocios-usando-telescopio-avion-papel_24381-1046.jpg" width="400">
 </p>
 
-### Es un servicio para las empresas que tienen que gastar demasiada energía fósil al momento de hacer un proceso, se llama Smart Energy y es un panel solar que permitirá reducir el consumo de energía fósil; a diferencia de otras entidades que impulsan los paneles solares nuestro producto contará con una aplicación que llevará el registro de todas las acciones del panel solar.
+### Es un servicio para las empresas que tienen que gastar demasiada energía fósil al momento de hacer un proceso. Se llama Smart Energy y es un panel solar que permitirá reducir el consumo de energía fósil. A diferencia de otras entidades que impulsan los paneles solares nuestro producto contará con una aplicación que llevará el registro de todas las acciones del panel solar.
