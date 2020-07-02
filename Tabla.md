@@ -11,7 +11,7 @@ Visión: Es un servicio para las empresas que tienen que gastar demasiada energ�
   </tr>
   <tr>
     <td>Directivas de las empresas: Cliente interesado en los procesos del panel solar.</td>
-    <td>Mayormente soleado</td>
+    <td>El alto consumo de energía por parte de combustibles fósiles.</td>
     <td>Parcialmente nublado</td>
   </tr>
   <tr>
