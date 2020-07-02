@@ -26,7 +26,7 @@ Visión: Es un servicio para las empresas que tienen que gastar demasiada energ�
   <tr>
     <td>Personas del común que requieran el servicio: Personas que en futuro quieran obtener el servicio.</td>
     <td>Tener una reducción en el consumo de energía fósil en las empresas.</td>
-    
+    <td></td>
     <td>Impulsar las energías renovables.</td>
   </tr>
 </table>
