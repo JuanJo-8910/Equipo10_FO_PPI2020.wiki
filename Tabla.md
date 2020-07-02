@@ -5,10 +5,10 @@ Visión: Es un servicio para las empresas que tienen que gastar demasiada energ�
 </table>
 <table>
   <tr>
-    <th>Interesados</th>
-    <th>Necesidades</th>
-    <th>Características del producto</th>
-    <th>Beneficios</th>
+    <th>**Interesados**</th>
+    <th>**Necesidades**</th>
+    <th>**Características del producto**</th>
+    <th>**Beneficios**</th>
   </tr>
   <tr>
     <td>Directivas de las empresas: Cliente interesado en los procesos del panel solar.</td>
