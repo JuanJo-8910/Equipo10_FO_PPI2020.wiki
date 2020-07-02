@@ -1,6 +1,6 @@
 <table>
 <td> 
-Visión: Es un servicio para las empresas que tienen que gastar demasiada energía fósil al momento de hacer un proceso se llama smart energy y es un panel solar que permitirá reducir el consumo de energía fósil a diferencia de otras entidades que impulsan los paneles solares nuestro producto contará con una aplicación que llevará el registro de todas las acciones del panel solar.
+Visión: Es un servicio para las empresas que tienen que gastar demasiada energía fósil al momento de hacer un proceso, se llama Smart Energy y es un panel solar que permitirá reducir el consumo de energía fósil; a diferencia de otras entidades que impulsan los paneles solares nuestro producto contará con una aplicación que llevará el registro de todas las acciones del panel solar.
 </td>
 </table>
 <table>
