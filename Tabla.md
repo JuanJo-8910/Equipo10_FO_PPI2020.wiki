@@ -5,13 +5,13 @@ Visión: Es un servicio para las empresas que tienen que gastar demasiada energ�
 </table>
 <table>
   <tr>
-   #  <th> Interesados</th>
+    <th>Interesados</th>
     <th>Necesidades</th>
     <th>Características del producto</th>
     <th>Beneficios</th>
   </tr>
   <tr>
-    <td>Directivas de las empresas: Cliente interesado en los procesos del panel solar.</td>
+    <td>**Directivas de las empresas:** Cliente interesado en los procesos del panel solar.</td>
     <td>El alto consumo de energía por parte de combustibles fósiles.</td>
     <td>Llevar el registro de cuánto gasta el panel, cuanto recoge en el día, y cuanto tiene actualmente.</td>
     <td>Generar un consumo de energía amigable con el medio ambiente.</td>
