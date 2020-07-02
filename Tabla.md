@@ -5,12 +5,12 @@ Visión: Es un servicio para las empresas que tienen que gastar demasiada energ�
 </table>
 <table>
   <tr>
-    <th>Hoy</th>
+    <th>Interesados</th>
     <th>Mañana</th>
     <th>Sábado</th>
   </tr>
   <tr>
-    <td>Soleado</td>
+    <td>Directivas de las empresas: Cliente interesado en los procesos del panel solar.</td>
     <td>Mayormente soleado</td>
     <td>Parcialmente nublado</td>
   </tr>
