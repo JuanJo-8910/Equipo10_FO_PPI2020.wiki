@@ -12,7 +12,7 @@ Visión: Es un servicio para las empresas que tienen que gastar demasiada energ�
   <tr>
     <td>Directivas de las empresas: Cliente interesado en los procesos del panel solar.</td>
     <td>El alto consumo de energía por parte de combustibles fósiles.</td>
-    <td>Parcialmente nublado</td>
+    <td>Llevar el registro de cuánto gasta el panel, cuanto recoge en el día, y cuanto tiene actualmente.</td>
   </tr>
   <tr>
     <td>19°C</td>
