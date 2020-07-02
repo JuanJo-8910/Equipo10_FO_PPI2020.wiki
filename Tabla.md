@@ -18,13 +18,15 @@ Visión: Es un servicio para las empresas que tienen que gastar demasiada energ�
 
   </tr>
   <tr>
-    <td>19°C</td>
-    <td>17°C</td>
-    <td>12°C</td>
+    <td>Administradores del sistema: Personas encargadas del mantenimiento y el correcto funcionamiento de la aplicación.</td>
+    <td>Reducir la contaminación ambiental ocasionada por los combustibles fósiles.</td>
+    <td>Generar energía amigable con el medio ambiente.</td>
+    <td>Disminuir la explotación de combustibles fósiles.</td>
   </tr>
   <tr>
-    <td>E 13 km/h</td>
-    <td>E 11 km/h</td>
-    <td>S 16 km/h</td>
+    <td>Personas del común que requieran el servicio: Personas que en futuro quieran obtener el servicio.</td>
+    <td>Tener una reducción en el consumo de energía fósil en las empresas.</td>
+    
+    <td>Impulsar las energías renovables.</td>
   </tr>
 </table>
