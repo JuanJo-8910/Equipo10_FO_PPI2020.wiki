@@ -62,3 +62,10 @@ Bienvenido a nuestra wiki
 </p>
 
 ### Es un servicio para las empresas que tienen que gastar demasiada energía fósil al momento de hacer un proceso. Se llama Smart Energy y es un panel solar que permitirá reducir el consumo de energía fósil. A diferencia de otras entidades que impulsan los paneles solares nuestro producto contará con una aplicación que llevará el registro de todas las acciones del panel solar.
+
+***
+
+<p align="center" font-size="70"> 
+<img src="https://user-images.githubusercontent.com/65958246/86390713-30ce5e00-bc5e-11ea-83c1-abc4e525a796.jpeg" width="400">
+</p>
+
