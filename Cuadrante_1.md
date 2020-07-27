@@ -59,8 +59,8 @@ Bienvenido a nuestra wiki
 # Descripción de los interesados:
 <table>
   <tr>
-    <th> <b>Nombre </b></th>
-    <th>Directivas de las empresas</th>
+    <td> <b>Nombre </b></td>
+    <td>Directivas de las empresas</td>
   </tr>
   <tr>
     <td> <b>Función </b></td>
