@@ -59,30 +59,40 @@ Bienvenido a nuestra wiki
 # Descripción de los interesados:
 <table>
   <tr>
-    **<th>Nombre</th>**
+    <th> <b>Nombre </b></th>
     <th>Directivas de las empresas</th>
   </tr>
   <tr>
-    <td> <b>Directivas de las empresas: </b> Cliente interesado en los procesos del panel solar.</td>
-    <td>El alto consumo de energía por parte de combustibles fósiles.</td>
-    <td>Llevar el registro de cuánto gasta el panel, cuanto recoge en el día, y cuanto tiene actualmente.</td>
-    <td>Generar un consumo de energía amigable con el medio ambiente.</td>
-
+    <td> <b>Función </b></td>
+    <td>Usuario</td>  
   </tr>
   <tr>
-    <td> <b>Administradores del sistema: </B> Personas encargadas del mantenimiento y el correcto funcionamiento de la aplicación.</td>
-    <td>Reducir la contaminación ambiental ocasionada por los combustibles fósiles.</td>
-    <td>Generar energía amigable con el medio ambiente.</td>
-    <td>Disminuir la explotación de combustibles fósiles.</td>
+    <td> <b>Relevancia </b></td>
+    <td>Alta</td>
   </tr>
   <tr>
-    <td> <b>Personas del común que requieran el servicio: </b> Personas que en futuro quieran obtener el servicio.</td>
-    <td>Tener una reducción en el consumo de energía fósil en las empresas.</td>
-    <td></td>
-    <td>Impulsar las energías renovables.</td>
+    <td> <b>Rol en el sistema </b></td>
+    <td>Gerente de la empresa</td>
   </tr>
   <tr>
-    <td> <b>Competencia: </b> Empresas que también impulsan la energía amigable con el medio ambiente con paneles solares.</td>
+    <td> <b>Contacto </b></td>
+    <td> gerente@laempresa.com </td>
+  </tr>
+  <tr>
+    <td> <b>Responsabilidades </b></td>
+    <td> Analizar y verificar el consumo de energía diario</td>
+  </tr>
+  <tr>
+    <td> <b>Conocimientos </b></td>
+    <td> Manejo de Smartphone, para la utilización de la aplicación</td>
+  </tr>
+  <tr>
+    <td> <b>Disponibilidad </b></td>
+    <td> Diariamente, siempre y cuando tenga acceso a Internet y a un Smartphone</td>
+  </tr>
+  <tr>
+    <td> <b>Objetivos </b></td>
+    <td> Disminuir el consumo de energía por medio de combustibles fósiles y mejorar el medio ambiente</td>
   </tr>
 </table>
 
