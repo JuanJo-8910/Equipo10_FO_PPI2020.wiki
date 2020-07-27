@@ -55,9 +55,6 @@ Bienvenido a nuestra wiki
 </p>
 
 ***
-
-# Descripción de los interesados:
-
 # Visión:
 <p align="center" font-size="70"> 
 <img src="https://image.freepik.com/vector-gratis/hombre-negocios-usando-telescopio-avion-papel_24381-1046.jpg" width="400">
