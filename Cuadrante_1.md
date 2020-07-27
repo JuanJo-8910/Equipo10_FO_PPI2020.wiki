@@ -55,6 +55,37 @@ Bienvenido a nuestra wiki
 </p>
 
 ***
+
+# Descripción de los interesados:
+<table>
+  <tr>
+    **<th>Nombre</th>**
+    <th>Directivas de las empresas</th>
+  </tr>
+  <tr>
+    <td> <b>Directivas de las empresas: </b> Cliente interesado en los procesos del panel solar.</td>
+    <td>El alto consumo de energía por parte de combustibles fósiles.</td>
+    <td>Llevar el registro de cuánto gasta el panel, cuanto recoge en el día, y cuanto tiene actualmente.</td>
+    <td>Generar un consumo de energía amigable con el medio ambiente.</td>
+
+  </tr>
+  <tr>
+    <td> <b>Administradores del sistema: </B> Personas encargadas del mantenimiento y el correcto funcionamiento de la aplicación.</td>
+    <td>Reducir la contaminación ambiental ocasionada por los combustibles fósiles.</td>
+    <td>Generar energía amigable con el medio ambiente.</td>
+    <td>Disminuir la explotación de combustibles fósiles.</td>
+  </tr>
+  <tr>
+    <td> <b>Personas del común que requieran el servicio: </b> Personas que en futuro quieran obtener el servicio.</td>
+    <td>Tener una reducción en el consumo de energía fósil en las empresas.</td>
+    <td></td>
+    <td>Impulsar las energías renovables.</td>
+  </tr>
+  <tr>
+    <td> <b>Competencia: </b> Empresas que también impulsan la energía amigable con el medio ambiente con paneles solares.</td>
+  </tr>
+</table>
+
 # Visión:
 <p align="center" font-size="70"> 
 <img src="https://image.freepik.com/vector-gratis/hombre-negocios-usando-telescopio-avion-papel_24381-1046.jpg" width="400">
@@ -96,6 +127,7 @@ Bienvenido a nuestra wiki
     <td> <b>Competencia: </b> Empresas que también impulsan la energía amigable con el medio ambiente con paneles solares.</td>
   </tr>
 </table>
+
 ***
 
 <p align="center" font-size="70"> 
