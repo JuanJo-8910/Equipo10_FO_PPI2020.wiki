@@ -209,6 +209,8 @@ Bienvenido a nuestra wiki
     <td>Tratar de vender el servicio antes que la otra empresa competidora</td>
   </tr>
 </table>
+
+
 # Visión:
 <p align="center" font-size="70"> 
 <img src="https://image.freepik.com/vector-gratis/hombre-negocios-usando-telescopio-avion-papel_24381-1046.jpg" width="400">
