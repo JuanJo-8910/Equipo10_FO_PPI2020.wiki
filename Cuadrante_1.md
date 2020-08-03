@@ -259,3 +259,5 @@ Bienvenido a nuestra wiki
 <img src="https://user-images.githubusercontent.com/65958246/86390713-30ce5e00-bc5e-11ea-83c1-abc4e525a796.jpeg" width="400">
 </p>
 
+# Enlace de Prototipos:
+### https://marvelapp.com/prototype/7866fh8/screen/71552845
