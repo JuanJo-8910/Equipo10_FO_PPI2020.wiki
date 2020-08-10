@@ -157,7 +157,20 @@
     <td>Tratar de vender el servicio antes que la otra empresa competidora</td>
   </tr>
 </table>
+
+***
+
 # Tablero de Visión del Producto
+<table>
+  <tr>
+    <td> <b>Visión: Es un servicio para las empresas que tienen que gastar demasiada energía fósil al momento de hacer un proceso se llama Smart Energy y es un panel solar que permitirá reducir el consumo de energía fósil a diferencia de otras entidades que impulsan los paneles solares nuestro producto contará con una aplicación que llevará el registro de todas las acciones del panel solar.</b></td>
+  </tr>
+  <tr>
+    <td> <b>Función </b></td>
+    <td>Usuario</td>  
+  </tr>
+
+
 # Historias de Usuario:
 # Criterios de Aceptación:
 # Mapa de Historias de Usuario:
