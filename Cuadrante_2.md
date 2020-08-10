@@ -168,7 +168,7 @@
 </table>
 <table>
   <tr>
-    <td> Interesados:
+    <td> <b>Interesados: </b>
 
 Directivas de las empresas: Cliente interesado en los procesos del panel solar.
 
@@ -179,7 +179,7 @@ Personas del común que requieran el servicio: Personas que en futuro quieran ob
 
 Competencia: Empresas que también impulsan la energía amigable con el medio ambiente con paneles solares
 </td>
-<td> Necesidades:
+<td> <b> Necesidades: </b>
 
 El alto consumo de energía por parte de combustibles fósiles.
 
@@ -188,15 +188,15 @@ Reducir la contaminación ambiental ocasionada por los combustibles fósiles.
 Tener una reducción en el consumo de energía fósil en las empresas.
 </td>  
 <td>
-Características del Producto:
+
+<b>Características del Producto: </b>
 
 Llevar el registro de cuánto gasta el panel, cuanto recoge en el día, y cuanto tiene actualmente.
 
 Generar energía amigable con el medio ambiente.
 
 </td>
-<td>
-Beneficios
+<td> <b>Beneficios: </b>
 
 Generar un consumo de energía amigable con el medio ambiente.
 
