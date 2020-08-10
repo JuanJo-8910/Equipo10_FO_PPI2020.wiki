@@ -165,10 +165,49 @@
   <tr>
     <td> <b>Visión: Es un servicio para las empresas que tienen que gastar demasiada energía fósil al momento de hacer un proceso se llama Smart Energy y es un panel solar que permitirá reducir el consumo de energía fósil a diferencia de otras entidades que impulsan los paneles solares nuestro producto contará con una aplicación que llevará el registro de todas las acciones del panel solar.</b></td>
   </tr>
+</table>
+<table>
   <tr>
-    <td> <b>Función </b></td>
-    <td>Usuario</td>  
+    <td> Interesados:
+
+Directivas de las empresas: Cliente interesado en los procesos del panel solar.
+
+Administradores del sistema:
+Personas encargadas del mantenimiento y el correcto funcionamiento de la aplicación.
+
+Personas del común que requieran el servicio: Personas que en futuro quieran obtener el servicio.
+
+Competencia: Empresas que también impulsan la energía amigable con el medio ambiente con paneles solares
+</td>
+<td> Necesidades:
+
+El alto consumo de energía por parte de combustibles fósiles.
+
+Reducir la contaminación ambiental ocasionada por los combustibles fósiles.
+
+Tener una reducción en el consumo de energía fósil en las empresas.
+</td>  
+<td>
+Características del Producto:
+
+Llevar el registro de cuánto gasta el panel, cuanto recoge en el día, y cuanto tiene actualmente.
+
+Generar energía amigable con el medio ambiente.
+
+</td>
+<td>
+Beneficios
+
+Generar un consumo de energía amigable con el medio ambiente.
+
+Disminuir la explotación de combustibles fósiles.
+
+Impulsar las energías renovables.
+
+</td>
   </tr>
+</table>
+
 
 
 # Historias de Usuario:
