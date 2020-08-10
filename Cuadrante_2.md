@@ -177,8 +177,7 @@ Personas encargadas del mantenimiento y el correcto funcionamiento de la aplicac
 
 Personas del común que requieran el servicio: Personas que en futuro quieran obtener el servicio.
 
-Competencia: Empresas que también impulsan la energía amigable con el medio ambiente con paneles solares
-</td>
+Competencia: Empresas que también impulsan la energía amigable con el medio ambiente con paneles solares</td>
 <td> <b> Necesidades: </b>
 
 El alto consumo de energía por parte de combustibles fósiles.
