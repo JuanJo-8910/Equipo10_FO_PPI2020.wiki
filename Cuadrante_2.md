@@ -212,6 +212,7 @@ Impulsar las energías renovables.
 
 # Historias de Usuario:
 
+
 ### 1. Cuando cualquier usuario falle más de 3 veces en el login de administradores o usuarios, se le cancelará el ingreso por 1 hora. 
 
 ### 2. Nosotros como desarrolladores del sistema deseamos que el cliente o usuario tenga un mejor conocimiento de las estadísticas de la energía de su empresa u hogar.
