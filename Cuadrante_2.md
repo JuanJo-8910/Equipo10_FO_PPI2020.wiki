@@ -9,51 +9,6 @@
 
 ***
 
-# Tablero de Visión del Producto
-<table>
-  <tr>
-    <td> <b>Interesados: </b>
-
-Directivas de las empresas: Cliente interesado en los procesos del panel solar.
-
-Administradores del sistema:
-Personas encargadas del mantenimiento y el correcto funcionamiento de la aplicación.
-
-Personas del común que requieran el servicio: Personas que en futuro quieran obtener el servicio.
-
-Competencia: Empresas que también impulsan la energía amigable con el medio ambiente con paneles solares</td>
-<td> <b> Necesidades: </b>
-
-El alto consumo de energía por parte de combustibles fósiles.
-
-Reducir la contaminación ambiental ocasionada por los combustibles fósiles.
-
-Tener una reducción en el consumo de energía fósil en las empresas.
-</td>  
-<td>
-
-<b>Características del Producto: </b>
-
-Llevar el registro de cuánto gasta el panel, cuanto recoge en el día, y cuanto tiene actualmente.
-
-Generar energía amigable con el medio ambiente.
-
-</td>
-<td> <b>Beneficios: </b>
-
-Generar un consumo de energía amigable con el medio ambiente.
-
-Disminuir la explotación de combustibles fósiles.
-
-Impulsar las energías renovables.
-
-</td>
-  </tr>
-</table>
-
-
-***
-
 # Historias de Usuario:
 
 
