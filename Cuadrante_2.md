@@ -1,8 +1,7 @@
 
 
 # Historias de Usuario:
-
-![image](https://www.google.com.co/url?sa=i&url=https%3A%2F%2Fscrum.mx%2Finformate%2Fhistorias-de-usuario&psig=AOvVaw28sI4R25mYklnZbaBqMT0t&ust=1598371330495000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCZ5bObtOsCFQAAAAAdAAAAABAD)
+![historias](https://user-images.githubusercontent.com/65958246/91068494-fcda3e00-e5f9-11ea-9337-1690e744a403.png)
 
 ### 1. Cuando cualquier usuario falle más de 3 veces en el login de administradores o usuarios, se le cancelará el ingreso por 1 hora. 
 
