@@ -56,8 +56,10 @@ https://docs.google.com/spreadsheets/d/1_zggjRJEDaQwu3wbNiVq5YHEnXLAuzKw/edit#gi
 
 
 # Cuadro de Objetos:
+https://jamboard.google.com/d/1NtWFIuIQPRyzeUyJgcz0FQUT_xH2lnZm6bLTJdwiQPE/viewer?f=1
 
 # Flujo de Tareas:
+https://www.canva.com/folder/FAEErNE6vYk
 
 # Prototipo de Alta Fidelidad:
 https://marvelapp.com/prototype/7866fh8/screen/71552845
