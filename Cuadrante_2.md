@@ -1,8 +1,10 @@
 
 
 # Historias de Usuario:
+<p align="center" font-size="70"> 
 ![historias](https://user-images.githubusercontent.com/65958246/91068494-fcda3e00-e5f9-11ea-9337-1690e744a403.png)
 
+</p>
 ### 1. Cuando cualquier usuario falle más de 3 veces en el login de administradores o usuarios, se le cancelará el ingreso por 1 hora. 
 
 * Cuando cualquier persona  falle más de 3 veces en el login de usuario o administrador  es bloqueado.
