@@ -2,10 +2,10 @@
 
 # Historias de Usuario:
 <p align="center" font-size="70"> 
-![historias](https://user-images.githubusercontent.com/65958246/91068494-fcda3e00-e5f9-11ea-9337-1690e744a403.png)
-
+<img src=https://user-images.githubusercontent.com/65958246/91068494-fcda3e00-e5f9-11ea-9337-1690e744a403.png width="400">
 </p>
-### 1. Cuando cualquier usuario falle más de 3 veces en el login de administradores o usuarios, se le cancelará el ingreso por 1 hora. 
+
+###  1. Cuando cualquier usuario falle más de 3 veces en el login de administradores o usuarios, se le cancelará el ingreso por 1 hora. 
 
 * Cuando cualquier persona  falle más de 3 veces en el login de usuario o administrador  es bloqueado.
 * Si el usuario ingresa el login correcto ingresa al menú que escogió.
@@ -50,9 +50,9 @@
 https://docs.google.com/spreadsheets/d/1_zggjRJEDaQwu3wbNiVq5YHEnXLAuzKw/edit#gid=1365195682
 
 # Validación:
-
-![image](https://user-images.githubusercontent.com/65958246/89825942-02745600-db1b-11ea-8a51-86f8a6e164ca.png)
-
+<p align="center" font-size="70"> 
+<img src=https://user-images.githubusercontent.com/65958246/89825942-02745600-db1b-11ea-8a51-86f8a6e164ca.png>
+</p>
 
 
 # Cuadro de Objetos:
