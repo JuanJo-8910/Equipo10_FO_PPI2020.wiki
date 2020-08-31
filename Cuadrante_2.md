@@ -49,11 +49,13 @@
 # Mapa de Historias de Usuario:
 https://docs.google.com/spreadsheets/d/1_zggjRJEDaQwu3wbNiVq5YHEnXLAuzKw/edit#gid=1365195682
 
+# Prototipo de Media Fidelidad:
+https://marvelapp.com/prototype/7866fh8/screen/71552845
+
 # Validación:
 <p align="center" font-size="70"> 
 <img src=https://user-images.githubusercontent.com/65958246/89825942-02745600-db1b-11ea-8a51-86f8a6e164ca.png>
 </p>
-
 
 # Cuadro de Objetos:
 https://jamboard.google.com/d/1NtWFIuIQPRyzeUyJgcz0FQUT_xH2lnZm6bLTJdwiQPE/viewer?f=1
